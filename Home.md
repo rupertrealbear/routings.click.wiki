@@ -2,7 +2,11 @@
 ![Image of typical routing](http://routings.click/github-img/index.png)
 ### Interactive grid display of the routing 
 #### The status of the number squares are colour coded
-* Each major stage in the "life cycle" of a van or drop is given a name and corresponding colour scheme (colour key at the top of the page).
+* Each major stage ["status"] in the "life cycle" of a van or drop is given a name and corresponding colour scheme (colour key at the top of the page).
+
+    For the purposes of computer storage and manipulation, each "status" is assigned a number:
+
+    Hover over any coloured rectange in the colour key to see what numerical value that named status has. 
 * The [numbered] vans form the first row with drops underneath (collections are not shown).
 * The idea is to be able to see the progress of orders and the van as a whole - hopefully, from a distance.  
 #### The number squares are clickable
