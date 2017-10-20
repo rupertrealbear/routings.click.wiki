@@ -6,7 +6,7 @@
 
     For the purposes of computer storage and manipulation, each "status" is assigned a number:
 
-    Hover over any coloured rectange in the colour key to see what numerical value that named status has. 
+    Hover over any coloured rectange [or word] in the colour key to see what numerical value that named status has. 
 * The [numbered] vans form the first row with drops underneath (collections are not shown).
 * The idea is to be able to see the progress of orders and the van as a whole - hopefully, from a distance.  
 #### The number squares are clickable
